@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Services!</title>
+    <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <script src='https://www.noupe.com/embed/019aeeea47ad7fc6a423b91949d3b248e701.js'></script>
+        <button class="btn" onclick="document.getElementById('messageBox').style.display='none'">Got It</button>
+    </div>
+
+
+    <div class="wrap">
+
+        <div class="bg-stars">
+        <iframe
+            src="https://sketchfab.com/models/c8868b7ffc4a473eb5cd9203a59e3650/embed?autostart=1&preload=1&ui_infos=0&ui_controls=0&ui_watermark=0&transparent=1&scrollwheel=0&autospin=0.05"
+            allow="autoplay"
+            webkitallowfullscreen="true">
+        </iframe>
+    </div>
+    <div>
+    <div class="bg-overlay"></div>
+    <header>
+    <div class="announcement">
+            <marquee id="marqueeStyle" onmouseover="this.stop();" 
+                    onmouseout="this.start();">
+                <b>
+              Smart City Initiative, Designed for People, Powered by Innovation
+                </b>
+              </marquee>
+
+    </header>
+    <h1>Citizen Services</h1> 
+
+    <details open>
+      <summary>Quick Services</summary>
+      <p class="muted">Demo only — not real payments.</p>
+      <div class="grid2">
+        <div>
+          <label for="svc">Service</label>
+          <select id="svc">
+            <option>Water Bill</option>
+            <option>Electricity</option>
+            <option>Property Tax</option>
+          </select>
+        </div>
+        <div>
+          <label for="acc">Account ID</label>
+          <input id="acc" placeholder="e.g., WAT-12345" />
+        </div>
+      </div>
+      <div class="grid2">
+        <div>
+          <label for="amt">Amount (₹)</label>
+          <input id="amt" type="number" min="1" />
+        </div>
+     
+        <div class="actions">
+   <button class="btn btn-ghost" type="button">Pay Now</button>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>New Request</summary>
+      
+  
+      <form id="newRequestForm">
+          <div class="grid2">
+            <div>
+              <label for="rtype">Request Type</label>
+              <select id="rtype">
+                <option>Report Pothole</option>
+                <option>Report Streetlight</option>
+                <option>Schedule Waste Pickup</option>
+                <option>New Water Connection</option>
+                <option>Birth Certificate</option>
+              </select>
+            </div>
+            <div>
+              <label for="prio">Priority</label>
+              <select id="prio">
+                <option>Normal</option>
+                <option>High</option>
+                <option>Urgent</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid2">
+            <div>
+              <label for="area">Ward / Area</label>
+              <input id="area" placeholder="Ward 14, Beach Rd" required />
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" placeholder="9876543210" required />
+            </div>
+          </div>
+          <label for="det">Details</label>
+          <textarea id="det" placeholder="Describe the issue" required></textarea>
+          <div class="actions">
+        
+  <button class="btn btn-primary" type="submit" id="submitRequestBtn">Connecting...</button>
+
+          </div>
+      </form>
+      
+    </details>
+
+    <details>
+      <summary>Track Request</summary>
+      <div class="grid2">
+        <div>
+          <label for="tid">Ticket ID</label>
+          <input id="tid" placeholder="SC-ABCD-1234" />
+        </div>
+
+        <div class="actions">
+      <button class="btn btn-ghost" type="button">Lookup</button>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <table>
+        <thead><tr><th>Time</th><th>Status</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td>—</td><td>—</td><td class="muted">Enter a Ticket ID then click Lookup</td></tr>
+        </tbody>
+      </table>
+    </details>
+
+    <details>
+      <summary>FAQs</summary>
+      <p><strong>How do I file a complaint?</strong><br>Go to “New Request” and fill the form.</p>
+      <p><strong>Can I upload photos?</strong><br>Yes, add: <code>&lt;input type="file" accept="image/*"&gt;</code></p>
+      <p><strong>Where is my data stored?</strong><br>In this demo, nowhere (just pretend).</p>
+    </details>
+
+    <details>
+      <summary>Helplines</summary>
+      <table>
+        <thead><tr><th>Department</th><th>Phone</th></tr></thead>
+        <tbody>
+          <tr><td>Emergency (Fire/Rescue)</td><td>101</td></tr>
+          <tr><td>Women Helpline</td><td>1091</td></tr>
+          <tr><td>Sanitation Control Room</td><td>1800-300-100</td></tr>
+          <tr><td>Water Supply</td><td>1800-222-555</td></tr>
+          <tr><td>Electricity Complaints</td><td>1912</td></tr>
+        </tbody>
+      </table>
+    </details>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Smart City Initiative</h3>
+                    <p>Creating a more connected, efficient, and sustainable urban environment through innovative technology and community collaboration.</p>
+                </div>
+              
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Email: info@smartcity.example</p>
+              
+        
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2050 Smart City Initiative. All rights reserved. | Designed for People, Powered by Innovation</p>
+            </div>
+        </div>
+    </footer>
+  </div>
+
+ 
+</body>
+</html>
